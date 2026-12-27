@@ -1,0 +1,6 @@
+{
+  "name": "Folio Medica",
+  "description": "Warm clinical editorial MBBS question archive and revision desk with fast browsing, mastery tracking, MCQ practice, high-yield analytics, and printable revision sheets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

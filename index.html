@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Folio Medica — MBBS Question Archive &amp; Revision Desk</title>
+    <meta
+      name="description"
+      content="Warm clinical editorial MBBS question archive and revision desk with fast browsing, mastery tracking, MCQ practice, high-yield analytics, and printable revision sheets."
+    />
+    <meta property="og:title" content="Folio Medica — MBBS Question Archive &amp; Revision Desk" />
+    <meta
+      property="og:description"
+      content="Organised 4-year MBBS theory and MCQ archive with mastery tracking, custom revision lists, high-yield topic heatmaps, and print-ready sheets."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..500&family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var raw = localStorage.getItem('folio_medica_store_v1');
+          var theme = raw ? (JSON.parse(raw).prefs || {}).theme : null;
+          if (!theme) {
+            theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+          }
+          if (theme === 'dark') document.documentElement.classList.add('dark');
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="antialiased">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
